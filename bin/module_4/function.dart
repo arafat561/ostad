@@ -45,8 +45,9 @@ double calculate (double length,double width){
 
 }
  ///lambda (arrow function)
-double calculateArrow (double length,double width){
+double calculateArrow (double length,double width) => length*width;
+/*double calculateArrow (double length,double width){
  double area= length*width;
 return area;
-}
+}*/
 
